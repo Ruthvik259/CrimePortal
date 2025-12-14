@@ -1,0 +1,319 @@
+.title {
+    width: 100%;
+    text-align: center;
+    color: #00ff00;
+    margin-bottom: 1;
+}
+
+.info {
+    width: 100%;
+    text-align: center;
+    color: #a01d1d; 
+    margin-bottom: 2;
+}
+
+#Choice_button{
+    width: 100%;
+    height: auto;
+    align: center middle;
+    margin-top: 2;
+}
+
+Button {
+    height: 5;
+    min-width: 35;
+    margin: 0 4;
+    text-style: bold;
+    border: heavy white;
+    text-align: center;
+}
+
+#Register_button{
+    background: #b30000;
+    color: white;
+}
+
+#Register_button:hover {
+    background: #ff0000;
+}
+
+#Track_button{
+    background: #004d99;
+    color: white;
+}
+
+#Track_button:hover {
+    background: #0066cc;
+}
+
+.Reg_Head{
+    width: 100%;
+    text-align: center;
+    color: #cf7500;
+    margin-bottom: 1;
+}
+
+.reg_info{
+    width: 100%;
+    text-align: left;
+    color:#ff0000
+}
+.track_info{
+    width: 100%;
+    text-align: left;
+    color:#ff0000
+}
+.choose{
+    width: 100%;
+    text-align: left;
+    color:aliceblue
+}
+.Track_Head{
+    width: 100%;
+    text-align: center;
+    color: #cf7500;
+    margin-bottom: 1;
+}
+.complainttype{
+    width: 100%;
+    text-align: left;
+    color:aliceblue
+}
+#search_input {
+    width: 70%;
+    margin-right: 1;
+}
+#datecontainer, #timecontainer {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#state{
+    height: auto;
+    width:30%;
+    min-width: 20;
+    margin-right: 1;
+}
+
+#location{
+    width: 1fr;
+}
+
+#placecontainer {
+    height: auto;
+    width: 100%;
+    margin-bottom: 2;
+    align-vertical: middle;
+}
+
+#main_scroll {
+    height: 1fr; 
+    width: 100%;
+    overflow-y: scroll;
+}
+
+.RegisterComplaint {
+    height: 100%;
+    overflow: hidden;
+    align: center top;
+}
+
+.spacer {
+    height: 3;
+    width: 100%;
+}
+
+#namesus{
+    margin-top:2;
+}
+#sus_desc {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+.row {
+    height: auto;
+    width: 100%;
+    margin-bottom: 1;
+}
+
+.sus_mob {
+    width: 1fr;
+    margin-right: 1;
+}
+
+.susmail {
+    width: 1fr;
+}
+
+#susname{
+    height: auto;
+    width:50%;
+    min-width: 20;
+    margin-right: 1;
+}
+
+#susage{
+    width: 50%;
+}
+
+#susdetails{
+    height: auto;
+    width: 100%;
+    padding: 1;
+}
+
+
+#vicdetails {
+    height: 3;
+    align: left middle;
+    margin-bottom: 1;
+    layout: horizontal;
+}
+
+#vicdetails{
+    margin-right: 1;
+    width: auto;
+    align: left middle;
+}
+
+#vicname {
+    width: 35%;
+    margin-right: 1;
+}
+
+#vicage {
+    width: 15%;
+    margin-right: 1;
+}
+
+#vicoccupation {
+    width: 1fr;
+}
+
+.vic_contact {
+    height: 3;
+    margin-top: 1;
+    layout: horizontal;
+}
+
+.rep_name{
+    width: 30%;
+    margin-right: 1;
+}
+.rep_mob {
+    width: 30%;
+}
+
+.repmail {
+    width: 1fr;
+}
+
+.declaration {
+    margin-top: 1;
+    margin-bottom: 1;
+    text-style: bold;
+}
+
+.submit_btn {
+    width: 20%;
+    margin-bottom: 2;
+    text-align: center;
+}
+
+.bottom_action_bar {
+    height: auto;
+    margin-top: 1;
+    margin-bottom: 2;
+    align: right middle;
+    layout: horizontal;
+}
+
+.overview {
+    width: 100%;
+    text-align: center;
+    color: #1c77ff;
+    margin-bottom: 1;
+}
+
+.id_label {
+    width: 100%;
+    text-align: center;
+    color: #00ff00;
+    text-style: bold;
+    margin-top: 1;
+}
+#id_display {
+    width: 32;
+    height: 3;
+    text-align: center;
+    background: #1a1a1a;
+    border: tall #00ff00;
+    color: white;
+    margin-bottom: 2;
+}
+#home_btn {
+    min-width: 20;
+    background: #008000;
+    color: white;
+    border: none;
+}
+#home_btn:hover {
+    background: #00ff00;
+    color: black;
+}
+#complaint_table {
+    height: 1fr;
+    width: 100%;
+    margin-top: 1;
+    margin-bottom: 2;
+    border: heavy white;
+}
+
+.displaytitle {
+    width: 100%;
+    text-align: center;
+    text-style: bold;
+    color: #ff8800;
+    background: #1a1a1a;
+    padding: 1;
+    margin-bottom: 1;
+    border-bottom: solid #ff8800;
+}
+
+.header {
+    width: 100%;
+    background: #004d99;
+    color: white;
+    text-style: bold;
+    padding-left: 1;
+    margin-top: 1;
+    margin-bottom: 0;
+}
+
+.detail_row {
+    height: auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.item {
+    width: 1fr;
+    padding-left: 2;
+}
+
+.details {
+    width: 100%;
+    padding-left: 2;
+}
+
+.bottom_btn {
+    margin-top: 2;
+    width: 100%;
+    align: center middle;
+}
+
+#details_scroll {
+    scrollbar-color: #00ff00;
+}
